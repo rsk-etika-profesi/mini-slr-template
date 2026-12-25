@@ -4,7 +4,6 @@ Isi setelah membaca `README.md` dan `assignment/panduan-tugas.md`. Gunakan kalim
 
 - Nama:
 - NIM:
-- Kelas:
 - Username GitHub:
 
 ## Bukti baca
