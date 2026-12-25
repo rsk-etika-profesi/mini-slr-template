@@ -4,7 +4,6 @@ Etika Profesi dan HaKI – Rekayasa Sistem Komputer
 ### Identitas mahasiswa
 - Nama:
 - NIM:
-- Kelas:
 - Tahun akademik:
 
 ### Langkah pengerjaan
